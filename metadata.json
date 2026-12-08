@@ -1,0 +1,6 @@
+{
+  "name": "Music Academy",
+  "description": "International Western Music Learning Academy and Robo Music AI platform with bilingual Sinhala & English support, ABRSM/Trinity/RSL exam prep, AI-assisted practical video grading, live Zoom exams, interactive 88-key piano studio, world songs library, digital sheet/book publisher, and role-based dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

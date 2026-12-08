@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="shared_videos" path="videos/" />
+    <files-path name="academy_pdfs" path="pdfs/" />
+    <files-path name="academy_backups" path="backups/" />
+</paths>
